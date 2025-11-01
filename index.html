@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: #f9f7f3; /* crema suave */
+            padding: 40px 0;
+            margin: 0;
+            color: #3a3a37;    
+        }
+        .contenedor {
+            width: 600px;
+            margin: 40px auto;
+            background-color: #fffdf8; /* blanco cálido */
+            border: 1px solid #b8a6f1; /* lila suave */
+        }
+        .encabezado {
+            background-color: #b49ed9; /* violeta pastel */
+            padding: 20px;
+            display: flex;
+            align-items: center;
+        }   
+        .logo {
+            font-size: 14px;
+            padding: 10px 15px;
+            border: 1px solid #d4c0e8;
+            background-color: #d8c7f1;
+            color: #3d2f5a;
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: 300;
+            margin: 0 auto;
+            text-align: center;
+            color: #2c2541;
+        }
+        .menu {
+            background-color: #a88fe8; /* violeta más vivo */
+            display: flex;
+        }
+        .menu a {
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 13px;
+            border-right: 1px solid #9573d9;
+            flex: 1;
+            text-align: center;
+            color: #fffafc;
+        }
+        .menu a:hover {
+            background-color: #c1aceb; /* tono más claro al pasar */
+        }
+        .Imagenes {
+            display: flex;
+            height: 150px;
+        }
+        .Caja-imagen {
+            flex: 1;
+            background-color: #f3e5f5; /* lavanda clara */
+            border: 1px solid #cbb8e0;
+        }
+        .contenido {
+            display: flex;
+            min-height: 350px;
+        }
+        .barra-lateral {
+            width: 150px;
+            background-color: #f5e0f0; /* rosa pálido */
+            padding: 20px 10px;
+        }
+        h2 {
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: #573a7d;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li, p {
+            font-size: 11px;
+            margin-bottom: 7px;
+            color: #3f2e5a;
+        }
+        .principal {
+            flex: 1;
+            background-color: #e9def7; /* violeta pastel */
+            border-left: 1px solid #b8a6f1;
+            border-right: 1px solid #b8a6f1;
+        }
+        .pie {
+            background-color: #c6aedf; /* violeta grisáceo */
+            padding: 15px;
+            text-align: center;
+            font-size: 11px;
+            color: #fff;
+        }
+        .encabezado, .menu a, .pie {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="encabezado">
+            <div class="logo">Logo</div>
+            <h1>Cabecera</h1>
+        </div>
+        <div class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Servicio</a>
+            <a href="#">Cliente</a>
+            <a href="#">Soporte</a>
+            <a href="#">Contacto</a>
+        </div>
+        <div class="Imagenes">
+            <div class="Caja-imagen"></div>
+            <div class="Caja-imagen"></div>
+        </div>
+    
+        <div class="contenido">
+            <div class="barra-lateral">
+                <h2>Menu</h2>
+                <ul>
+                    <li>Tiwanacu</li>
+                    <li>Lago titicaca</li>
+                    <li>Valle de la Luna</li>
+                    <li>Madidi</li>
+                    <li>Isla del Sola</li>
+                    <li>Valle de las animas</li>
+                    <li>Cotapata</li>
+                    <li>Coroico</li>
+                </ul>
+            </div>
+            <div class="principal"></div>
+
+            <div class="barra-lateral">
+                <h2>De interes</h2>
+                <p>Line</p>
+                <p>Line</p>
+                <p>Line</p>
+                <p>Line</p>
+            </div>
+        </div>
+        <div class="pie">
+            <p>Gaby Aguilar Morejon</p>
+            <p>Autor-2025</p>
+        </div>
+    </div>
+</body>
+</html>
